@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Internship Project</title>
+  <link rel="stylesheet" href="style22.css">
+</head>
+<body>
+
+  <header>
+    <h1>My Project Implementation</h1>
+  </header>
+
+  <nav>
+    <a href="#" onclick="showSection('portfolio')">Portfolio</a>
+    <a href="#" onclick="showSection('todo')">To-Do App</a>
+    <a href="#" onclick="showSection('products')">Product Page</a>
+  </nav>
+
+  <main>
+    <!-- ===== Portfolio Section ===== -->
+    <section id="portfolio" class="active">
+      <h2>About Me</h2>
+      <p>Hello! I'm a passionate Front-End Web Developer skilled in HTML, CSS, and JavaScript.
+         I enjoy building responsive websites, dynamic interfaces, and functional web apps.
+         I focus on clean design, performance, and usability.</p>
+
+      <h2>Projects</h2>
+      <ul>
+        <li><strong>Portfolio Website</strong> – A responsive website built using HTML5 and CSS3 to showcase my projects and contact info.</li>
+        <li><strong>To-Do App</strong> – A JavaScript-based app with localStorage for persisting tasks.</li>
+        <li><strong>Product Filter Page</strong> – An interactive listing page where users can filter by category and sort items.</li>
+        <li><strong>Weather App (Bonus)</strong> – Real-time weather using OpenWeatherMap API.</li>
+      </ul>
+
+      <h2>Contact</h2>
+      <p>Email: developer@example.com<br>
+         LinkedIn: linkedin.com/in/developer<br>
+         GitHub: github.com/developer</p>
+    </section>
+
+    <!-- ===== To-Do App Section ===== -->
+    <section id="todo">
+      <h2>To-Do List / Note-Taking App</h2>
+      <div class="todo-container">
+        <input type="text" id="todoInput" placeholder="Enter task or note">
+        <button onclick="addTodo()">Add</button>
+        <button onclick="clearAll()">Clear All</button>
+        <ul id="todoList"></ul>
+      </div>
+    </section>
+
+    <!-- ===== Product Section ===== -->
+    <section id="products">
+      <h2>Product Listing</h2>
+
+      <div class="product-filter">
+        <label>Category:
+          <select id="categoryFilter" onchange="filterProducts()">
+            <option value="all">All</option>
+            <option value="electronics">Electronics</option>
+            <option value="books">Books</option>
+          </select>
+        </label>
+
+        <label>Sort by:
+          <select id="sortOption" onchange="filterProducts()">
+            <option value="default">Default</option>
+            <option value="price">Price</option>
+            <option value="rating">Rating</option>
+          </select>
+        </label>
+      </div>
+
+      <div id="productList"></div>
+    </section>
+  </main>
+
+  <script src="javascript33.js"></script>
+</body>
+</html>
